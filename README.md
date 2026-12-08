@@ -87,7 +87,7 @@ https://rayedchat.YOUR-NAME.workers.dev
 
 Keep it. Below it is called **YOUR-WORKER-URL**. (It will show errors until Step 5, that is normal: it has no secrets yet.)
 
-Want another name? Change `"name"` in `wrangler.jsonc` before deploying.
+Want another name, or to keep your IDs out of git? Copy `wrangler.jsonc` to `wrangler.local.jsonc` and edit that one instead. `npm run cloud:deploy` uses it automatically when it exists, and git ignores it (same for your own automations in `campaigns/` and anything in `private/`).
 
 ---
 

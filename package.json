@@ -12,9 +12,9 @@
     "cli": "node --env-file-if-exists=.env src/cli.js",
     "demo": "node src/demo.js",
     "test": "node --test",
-    "cloud:dev": "wrangler dev",
-    "cloud:build": "wrangler deploy --dry-run --outdir dist/cloudflare",
-    "cloud:deploy": "wrangler deploy",
+    "cloud:dev": "node scripts/wrangler.mjs dev",
+    "cloud:build": "node scripts/wrangler.mjs deploy --dry-run --outdir dist/cloudflare",
+    "cloud:deploy": "node scripts/wrangler.mjs deploy",
     "cloud:secrets": "node --env-file=.env src/export-cloud-secrets.js",
     "cloud": "node --env-file=.env src/cloud-cli.js",
     "dashboard:open": "node --env-file=.env src/open-dashboard.js"
