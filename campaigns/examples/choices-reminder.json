@@ -1,0 +1,60 @@
+{
+  "id": "guide-or-waitlist",
+  "name": "Choices · free guide or waitlist + reminder",
+  "enabled": false,
+  "flow_type": "choices",
+  "opening_mode": "choices",
+  "target": {
+    "kind": "specific"
+  },
+  "media_ids": [
+    "REPLACE_WITH_INSTAGRAM_MEDIA_ID"
+  ],
+  "keywords": [
+    "guide"
+  ],
+  "match": "word",
+  "require_follow": false,
+  "opening_message": "Thanks for the comment 🙏 Your free guide is in the next message.\n\nI'm also preparing a course. People on the waitlist get a discount on launch day. Interested?",
+  "follow_message": "To get the link, follow the account first, then tap the button again.",
+  "menu_message": "The course waitlist, or only the free guide?",
+  "links": [
+    {
+      "id": "waitlist",
+      "title": "Yes, add me",
+      "delivery_title": "Join the waitlist",
+      "url": "https://example.com/waitlist",
+      "message": "Great 🙌 Join the waitlist here 👇 Nothing to pay today.",
+      "add_tags": [
+        "interested"
+      ],
+      "on_click_tags": [
+        "clicked_waitlist"
+      ],
+      "after": {
+        "message": "And here is your free guide 🎁",
+        "title": "The free guide",
+        "url": "https://example.com/guide"
+      },
+      "follow_up": {
+        "text": "Don't forget your spot on the waitlist 😉",
+        "delay_seconds": 10800,
+        "title": "Join the waitlist",
+        "url": "https://example.com/waitlist",
+        "required_tags": [
+          "interested"
+        ],
+        "skip_if_tags": [
+          "clicked_waitlist"
+        ]
+      }
+    },
+    {
+      "id": "guide-only",
+      "title": "Only the guide",
+      "delivery_title": "The free guide",
+      "url": "https://example.com/guide",
+      "message": "Here is your free guide 🎁"
+    }
+  ]
+}

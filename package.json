@@ -1,0 +1,27 @@
+{
+  "name": "rayedchat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "worker": "node --env-file-if-exists=.env src/worker.js",
+    "cli": "node --env-file-if-exists=.env src/cli.js",
+    "demo": "node src/demo.js",
+    "test": "node --test",
+    "cloud:dev": "wrangler dev",
+    "cloud:build": "wrangler deploy --dry-run --outdir dist/cloudflare",
+    "cloud:deploy": "wrangler deploy",
+    "cloud:secrets": "node --env-file=.env src/export-cloud-secrets.js",
+    "cloud": "node --env-file=.env src/cloud-cli.js",
+    "dashboard:open": "node --env-file=.env src/open-dashboard.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "miniflare": "^5.20261023.3-beta",
+    "wrangler": "^4.156.0"
+  }
+}

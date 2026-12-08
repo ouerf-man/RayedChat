@@ -1,0 +1,41 @@
+{
+  "id": "free-resources",
+  "name": "Follow gate · 3 free resources",
+  "enabled": false,
+  "flow_type": "quick",
+  "target": {
+    "kind": "specific"
+  },
+  "media_ids": [
+    "REPLACE_WITH_INSTAGRAM_MEDIA_ID"
+  ],
+  "keywords": [],
+  "any_comment": true,
+  "match": "word",
+  "require_follow": true,
+  "opening_message": "Hey 👋 thanks for the comment! Tap the button and I'll send you the links.",
+  "opening_button": "Send me the links",
+  "follow_message": "To get the links, follow the account first, then tap the button again.",
+  "menu_message": "Here are the 3 websites 👇 enjoy!",
+  "delivery_message": "Here are the 3 websites 👇 enjoy!",
+  "links": [
+    {
+      "id": "one",
+      "title": "Resource one",
+      "url": "https://example.com/one",
+      "message": "Resource one"
+    },
+    {
+      "id": "two",
+      "title": "Resource two",
+      "url": "https://example.com/two",
+      "message": "Resource two"
+    },
+    {
+      "id": "three",
+      "title": "Resource three",
+      "url": "https://example.com/three",
+      "message": "Resource three"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ai-resources",
+  "enabled": false,
+  "media_ids": ["REPLACE_WITH_INSTAGRAM_MEDIA_ID"],
+  "keywords": ["GUIDE", "AI"],
+  "match": "word",
+  "require_follow": true,
+  "opening_message": "Thanks for your comment! Reply {start_code} and I’ll send you the resources. Reply STOP anytime to opt out.",
+  "follow_message": "Follow @your_username first, then tap ‘I’m following’ and I’ll check again.",
+  "menu_message": "You’re all set. Which resource would you like?",
+  "links": [
+    {
+      "id": "guide",
+      "title": "Get the AI guide",
+      "url": "https://example.com/ai-guide",
+      "message": "Here’s your AI guide.",
+      "follow_up": { "text": "Which part of the guide are you planning to try first?", "delay_seconds": 30 }
+    },
+    {
+      "id": "templates",
+      "title": "Get the templates",
+      "url": "https://example.com/templates",
+      "message": "Here are your templates.",
+      "follow_up": { "text": "Want help choosing a template for your workflow?", "delay_seconds": 30 }
+    }
+  ]
+}

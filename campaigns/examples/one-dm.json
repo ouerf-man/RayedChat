@@ -1,0 +1,36 @@
+{
+  "id": "one-dm-guide",
+  "name": "Direct · the link in the first DM",
+  "enabled": false,
+  "flow_type": "direct",
+  "target": {
+    "kind": "next_video"
+  },
+  "keywords": [
+    "GUIDE",
+    "guide"
+  ],
+  "match": "word",
+  "any_comment": false,
+  "triggers": {
+    "comments": true,
+    "dm": true,
+    "story_reply": true
+  },
+  "dm_match": "exact",
+  "require_follow": false,
+  "media_ids": [],
+  "facebook_post_ids": [],
+  "follow_message": "",
+  "menu_message": "",
+  "opening_message": "Thanks for the comment 🙏 here is the guide 👇",
+  "delivery_message": "Thanks for the comment 🙏 here is the guide 👇",
+  "links": [
+    {
+      "id": "guide",
+      "title": "The guide 📘",
+      "url": "https://example.com/guide?src=instagram"
+    }
+  ],
+  "public_replies": []
+}

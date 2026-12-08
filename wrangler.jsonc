@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rayedchat",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-10-30",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": true }],
+  "vars": {
+    "MODE": "live",
+    "META_LOGIN_SETUP": "unified",
+    "META_GRAPH_VERSION": "v26.0",
+    "SEND_INTERVAL_MS": "5000",
+    "SENDING_ENABLED": "false",
+    "META_APP_ID": "YOUR_META_APP_ID",
+    "META_LOGIN_CONFIG_ID": "YOUR_LOGIN_CONFIGURATION_ID"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "ACCOUNT", "class_name": "InstagramAccount" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["InstagramAccount"] }],
+  "observability": { "enabled": false }
+}
